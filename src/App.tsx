@@ -263,7 +263,7 @@ function App() {
                 description:
                   'Our rolling shutters are built for demanding commercial and industrial environments. Fabricated from high-tensile galvanised steel or aluminium profiles, they deliver exceptional strength, weather resistance, and long operational life. Available in manual crank, chain-operated, and motorised variants, each shutter is precision-engineered for smooth, quiet operation. Features include fire-rated options for safety compliance, perforated profiles for ventilation and visibility, insulated slats for temperature control, and stainless-steel bottom bars with anti-lift hooks. We customise dimensions, finishes, and automation levels to suit retail showrooms, warehouses, factories, hospitals, and residential garages.',
                 image:
-                  '/images/files_10691905-2026-06-29T11-10-56-228Z-files_10691905-2026-06-29T11-09-59-531Z-files_10691905-2026-06-29T11-07-44-215Z-files_10691905-2026-06-29T10-48-07-049Z-image.png',
+                  '/images/files_10691905-2026-06-30T19-23-14-788Z-files_10691905-2026-06-29T11-10-59-224Z-files_10691905-2026-06-29T11-10-02-313Z-files_10691905-2026-06-29T11-07-46-652Z-files_10691905-2026-06-29T10-50-53-277Z-image.png',
                 features: ['Motorised & Manual', 'Fire Rated Options', 'Perforated & Insulated Slats', 'Custom Dimensions', 'Anti-Lift Security'],
               },
               {
@@ -279,7 +279,7 @@ function App() {
                 description:
                   'Our automatic sliding doors combine elegant aesthetics with whisper-quiet, energy-efficient operation, making them ideal for retail stores, hotels, hospitals, airports, and corporate offices. Powered by premium European-grade drives, the doors feature microprocessor-controlled logic for precise opening and closing speeds, adjustable hold-open times, and obstacle detection through safety sensors. Frames are available in powder-coated aluminium or stainless steel, accommodating single, bi-parting, and telescopic configurations. Low-energy and full-energy modes, night-lock functions, and breakout panels for emergency egress are standard. All systems comply with EN 16005 safety standards.',
                 image:
-                  '/images/files_10691905-2026-06-29T11-10-59-224Z-files_10691905-2026-06-29T11-10-02-313Z-files_10691905-2026-06-29T11-07-46-652Z-files_10691905-2026-06-29T10-50-53-277Z-image.png',
+                  '/images/files_10691905-2026-06-30T19-23-15-504Z-files_10691905-2026-06-29T11-10-59-777Z-files_10691905-2026-06-29T11-10-02-510Z-files_10691905-2026-06-29T11-07-48-472Z-files_10691905-2026-06-29T10-51-46-649Z-image.png',
                 features: ['Microprocessor Controlled', 'Safety Obstacle Sensors', 'Single & Bi-Parting', 'Breakout Emergency Panel', 'EN 16005 Compliant'],
               },
               {
@@ -287,7 +287,7 @@ function App() {
                 description:
                   'Our automatic gate systems deliver robust, secure, and smooth entry management for residential colonies, commercial complexes, farmhouses, and industrial facilities. We supply and install swing gate operators, underground actuators, and high-speed sliding gate motors suited for leaf widths up to 8 metres and weights up to 2,500 kg. Each system includes infrared safety beams, flashing warning lights, and mechanical stop buffers. Access can be managed via remote control, keypad, intercom video station, RFID card, or smartphone app integration. Backup battery packs keep gates operational during power cuts, and manual release mechanisms allow safe manual operation in any emergency.',
                 image:
-                  '/images/files_10691905-2026-06-29T11-10-59-777Z-files_10691905-2026-06-29T11-10-02-510Z-files_10691905-2026-06-29T11-07-48-472Z-files_10691905-2026-06-29T10-51-46-649Z-image.png',
+                  '/images/files_10691905-2026-06-30T19-23-16-945Z-files_10691905-2026-06-29T11-11-01-259Z-files_10691905-2026-06-29T11-10-03-604Z-files_10691905-2026-06-29T11-07-49-772Z-files_10691905-2026-06-29T10-52-16-154Z-image.png',
                 features: ['Swing & Sliding Options', 'Up to 8m / 2500kg', 'Remote & App Control', 'Safety Beams & Backup Battery', 'Underground Actuators'],
               },
             ].map((product, index) => (
